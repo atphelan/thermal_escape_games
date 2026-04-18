@@ -13,7 +13,7 @@ clock = pygame.time.Clock()
 g = 1        # gravitational acceleration (pixels/s^2)
 k = 1          # strength of quadratic potential (spring constant-like)
 nu = 0.001          # Damping coefficient
-kick = 0.5     # velocity change per key press
+kick = 5     # velocity change per key press
 dt = 1      # timestep
 ball_radius = 15
 
@@ -31,6 +31,7 @@ font = pygame.font.SysFont(None, 32)
 
 running = True
 escaped = False
+drive = 0
 
 # --- Main loop ---
 while running:
@@ -40,15 +41,17 @@ while running:
 
     keys = pygame.key.get_pressed()
     if keys[pygame.K_LEFT]:
-        vx -= kick * dt
-    if keys[pygame.K_RIGHT]:
-        vx += kick * dt
+        drive = - kick * dt
+    elif keys[pygame.K_RIGHT]:
+        drive = kick * dt
+    else:
+        drive = 0
 
     # Apply gravity
     vy += g * dt
 
     # Apply quadratic restoring force in x (like walls of the well), overdamped
-    force_x = -k * (x - WIDTH/2) - vx * nu
+    force_x = -k * (x - WIDTH/2) - vx * nu + drive
     ax = force_x
     vx += ax * dt
 
