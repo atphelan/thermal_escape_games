@@ -8,7 +8,7 @@ Controls
 
     Tip: put one hand on A and the other on the Right arrow. Alternating two
     hands is noticeably faster than alternating two fingers of one hand, and
-    the final stage needs around 11 taps per second.
+    the final stage needs around 11 taps per second. Fast!
 
 The idea
     The particle sits in a well whose walls get steeper the higher it climbs
@@ -64,9 +64,9 @@ F_START = 0.8           # swings per second at the bottom of the well
 F_ESCAPE = 5.5          # swings per second at the rim (taps per second = 2x this)
 KICK = 0.3              # speed change per tap (rim-crossing speed is about 26)
 FRICTION = 0.12         # friction rate (1/s); higher = less forgiving
-FUMBLE = 0.02           # extra speed lost on a wrong-way tap (fraction)
+FUMBLE = 0.04           # extra speed lost on a wrong-way tap (fraction)
 START_SWING = 0.10      # starting swing as a fraction of the well's half-width
-ASSIST_MAX = 0.85       # 0 = no rhythm assist; 1 = particle snaps fully to your taps
+ASSIST_MAX = 0.75       # 0 = no rhythm assist; 1 = particle snaps fully to your taps
 ASSIST_FROM = 0.35      # heat at which the assist starts to fade in (reaches full at the rim)
 ASSIST_WINDOW = 0.35    # taps within this fraction of a swing of a crossing get assisted
 ASSIST_RATE = 0.95      # you get full assist when tapping at this fraction of the required rate
