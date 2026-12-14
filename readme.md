@@ -39,3 +39,9 @@ A 60-second run across randomly generated terrain, carrying over the kicks, rhyt
 ## Tuning
 
 Each file opens with a block of settings: tempo range, kick size, friction (or energy lost per swing), assist strength and, in side_scroller.py, lean strength and terrain shape. The defaults were tuned with simulated players of varying timing accuracy. They have not been tuned by real players yet, so expect to adjust them.
+
+
+### Planned improvements
+
+- Series of valleys of different sizes to illustrate escape times being shorter in shallower wells
+- Stochasticity
